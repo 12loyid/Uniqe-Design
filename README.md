@@ -1,28 +1,24 @@
-# Uniqe Design — Android Studio Graphic Portfolio
+# Uniqe Design — Premium Graphic Portfolio App
 
-This project is branded as **Uniqe Design** and uses the supplied purple/blue `UD` logo as the Android app icon.
+A redesigned Android portfolio app based on the supplied Uniqe Design logo, UI reference, and feature requirements.
 
-## Included portfolio UX
-- Dark / Light mode
-- High Resolution / Compressed image preference
-- sRGB / Adobe RGB preference
-- Masonry, Clean Grid, Large Cards and List View options
-- Category filtering: Branding, UI/UX, Illustration, Motion Graphics, Packaging
-- Sorting: Most Recent, Most Viewed, Alphabetical
-- Bio and skill/software tags
-- Availability: Open to Work, Freelance/Contract, Not Available
-- Watermark and download-protection settings
-- Behance, Dribbble, Adobe Portfolio and social-link fields
-- Resume/CV management section
-- Project add/remove controls
-- Supplied app logo
-- Supplied UI reference image stored in `app/src/main/res/drawable/portfolio_ui_reference.png`
+## Included
+- Premium dark/light visual system
+- Home dashboard and featured projects
+- Portfolio search, categories and sorting
+- Add/remove projects
+- Services list with add/remove controls
+- Designer profile and contact details
+- Email, phone, Telegram and Google Maps actions
+- Display/image quality/color profile settings
+- Layout, category and sorting preferences
+- Availability status
+- Watermark and download protection toggles
+- Resume/image upload launcher
+- Social/portfolio management sections
+- Brand controls for logo/name/colors/slogan
+- English / አማርኛ language option placeholder
+- GitHub Actions workflow that builds an APK without Android Studio
 
-## Build a real APK
-1. Open the extracted folder in Android Studio.
-2. Let Gradle sync.
-3. Choose **Build > Build Bundle(s) / APK(s) > Build APK(s)**.
-4. For a signed release APK, use **Build > Generate Signed App Bundle / APK**.
-
-Application ID: `com.ge.graphicportfolio`
-App display name: `Uniqe Design`
+## Build on GitHub
+Push the project to a GitHub repository. The workflow in `.github/workflows/build-apk.yml` builds `app-debug.apk` and uploads it as `Uniqe-Design-APK`.
